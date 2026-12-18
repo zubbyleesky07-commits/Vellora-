@@ -1,0 +1,8 @@
+{
+  "name": "Vellora UI Mockup Studio",
+  "description": "Interactive purple-and-yellow UI mockups for the Vellora global social video app covering Home feed, Create video studio, Live streaming, and Coins Wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
